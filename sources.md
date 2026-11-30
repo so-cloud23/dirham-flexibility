@@ -29,7 +29,9 @@
 | Bank Al-Maghrib website , read by code | bkam.ma, cours de référence pages | 2015-2025 | 11/11/2026 | Salma | The site blocks automated requests (403 Forbidden), so the official API was used instead. |
 | Exports by product and partner | [OEC ] [oec.world](https://oec.world) | 2023 | 17/11/2026 | Salma | Detailed downloads need a paid Pro account, so WITS was used instead. | 
 | CPI weights | [HCP – Brefs du Plan n° 3] (https://hcp.ma/file/230486) | 2014 survey |18/11/2026 | Salma | Weights from a 2018 note, published before the base 2017 CPI. They differ slightly from the official file (e.g. education 6.25% vs 5.64%), so the official file was used. |
-for
+| Transportation imports ÷ exports (WITS) | WITS 2023 | 2023 | Rayane | Ratio 0.906, not used as the car m: imports include finished cars, trucks and aircraft for the Moroccan market, not only inputs to car exports. Replaced by the HS 8708 parts ratio (Comtrade). |
+| WTO TiVA for phosphates and clothing | [WTO TiVA profile: Morocco] (https://www.wto.org/english/res_e/statis_e/miwi_e/MA_e.pdf) | 2018 | Salma | Chemicals 30.6%, textiles 50.4%. Not used: more recent and specific sources preferred (OCP accounts 2023, Policy Center 2022, Comtrade 2023). |
+
 ## Other data
 
 | Data | Source | Period | Downloaded | By | Notes |
@@ -37,6 +39,21 @@ for
 | Dirham fluctuation band changes | Bank Al-Maghrib press releases | 2018, 2020 | 10/11/2026 | Rayane | Research into the effective dates and changes in the dirham fluctuation band. Official press-release links to be included. |
 | USD/TND (Tunisia) | to be added  | 2015-2025 | to be added | Salma | Comparison only |
 | USD/EGP (Egypt) | to be added | 2015-2025 | to be added  | Rayane | Comparison only |
+
+## Assumptions for the scenarios (m: imported share of each sector's value)
+| Data | Source | Period | Downloaded by | Notes |
+|---|---|---|---|---|
+| Customs ratios: imported inputs ÷ exports | [UN Comtrade](https://comtradeplus.un.org/), via `comtradeapicall` (Morocco, reporter 504) | 2023 | Salma | Cars: HS 8708 ÷ HS 8703 + 8708 = 0.31. Electrical: HS 8544 + 7408 + 8536 ÷ HS 8544 = 0.69. Phosphates: HS 2503 + 2814 ÷ HS 2510 + 2809 + 3103 + 3105 = 0.22. Clothing: HS 52, 54, 55, 60 ÷ HS 61, 62 = 0.76. Evidence cells in 03_scenarios. |
+| Car industry local integration | [Amachraa & Quelin, Policy Center, PP-22/07](https://www.policycenter.ma/sites/default/files/2022-04/PP_07-22_Amachraa-Quelin_1.pdf); [Amachraa, Policy Center, PP-23/09](https://www.policycenter.ma/sites/default/files/2023-05/PP_09-23_AMACHRAA.pdf); [Automotive Manufacturing Solutions](https://www.automotivemanufacturingsolutions.com/strategy/stellantis-kenitra-moroccos-automotive-powerhouse-accelerates/2617225) | 2022, 2023, 2026 | Salma | Local integration 60–65% (Renault), "a good two-thirds" (Stellantis Kenitra). Also used for which car inputs are imported (electronics, equipment) or local (wiring, seats). Pages to confirm in the PDFs. |
+| Car inputs made locally or not | [Bladi](https://en.bladi.net/stellantis-expands-morocco-operations-launches-engine-production-kenitra-plant,114728.html) (engines from May 2025); [Tyrepress](https://tyrepress.com/2024/10/sentury-morocco-factory-starts-tyre-production) (first tyre plant, Sept 2024); [Morocco World News](https://www.moroccoworldnews.com/2026/10/341754/gotion-to-launch-moroccos-first-battery-gigafactory-in-kenitra-the-week-of-october-20/) (first battery gigafactory, Oct 2026); [SteelOrbis](https://www.steelorbis.com/steel-news/latest-news/maghreb-steel-holds-talks-with-renault-for-possible-supply-agreement-884137.htm) (steel suppliers, 2015) | 2015–2026 | Salma | Engines, tyres and batteries were imported in 2023; steel sheet imported (2015 source). |
+| Wiring local integration | [Vedie, Policy Center, PP-20/34](https://www.policycenter.ma/sites/default/files/PP%20-%2020-34%20(Henri-louis%20Vedie)_0.pdf), p. 13 | 2014–2020 | Salma | Local integration in wiring: 33% (2014), 48% (2017), target 66% (2020). No legal local-content requirement; targets with incentives (p. 12, 15). |
+| OCP input costs and revenue | [OCP, Consolidated Financial Statements 2023](https://ocpsiteprodsa.blob.core.windows.net/media/2024-04/OCP%20FY%202023%20Consolidated%20Financial%20Statements.pdf), note 4.2.2, p. 21; [OCP FY 2023 Earnings Release](https://ocpsiteprodsa.blob.core.windows.net/media/2024-03/CP_OCP%20FY%202023%20Earnings%20Release_Website_vUK.pdf) | 2022–2023 | Salma | Revenue 91,277m MAD (2023), 114,574m (2022). Sulphur 8,088m, ammonia 10,144m, energy 2,831m, other 2,377m, all purchases 33,750m (2023). Sulphur + ammonia: 34.5% of revenue (2022), 20.0% (2023). EBITDA 29,396m, margin 32%. Used for phosphates m and the OCP case study. |
+| OCP revenue 2025 | [Challenge.ma](https://www.challenge.ma/groupe-ocp-un-chiffre-daffaires-en-nette-progression-en-2025-317223/) | 2025 | Salma | About 114bn MAD, +17%. Update line in the case study only. |
+| Clothing imported inputs | [Amachraa & Quelin, Policy Center, PP-22/07](https://www.policycenter.ma/sites/default/files/2022-04/PP_07-22_Amachraa-Quelin_1.pdf) | 2022 | Salma | 60–80% imported inputs (page to confirm). |
+| Food: foreign value added in exports | [WTO, Trade in Value Added profile: Morocco](https://www.wto.org/english/res_e/statis_e/miwi_e/MA_e.pdf), table "Top export industries" | 2018 | Salma | Food products and beverages: 20.9% (processed food). Used only for food. |
+| Food: greenhouse tomato costs | [AgriMaroc, technical sheet](https://www.agrimaroc.net/2018/07/09/fiche-technique-tomate-sous-serre/5/) (2018); [AgriMaroc, budget](https://www.agrimaroc.ma/investir-culture-tomate-maroc-budget-rentabilite/) (2025) | 2018, 2025 | Salma | Used only to show which inputs dominate (labour, local fertiliser); imported/local split is our classification. The two years bracket 2023. |
+| Tourism: import leakage | [UN Atlas of the Oceans, citing UNCTAD](https://www.oceansatlas.org/subtopic/en/c/72/) | n.d. | Salma | 10–20% for diversified developing economies, 40–50% for small economies. |
+| Tourism: inputs ceiling | [HCP, Compte satellite du tourisme 2024 (base 2014)](https://www.hcp.ma/Note-d-information-Compte-satellite-du-tourisme-de-2024-Base-2014_a4222.html) | 2019, 2024 | Salma | Production minus value added ≈ 45–47% of production (our calculation), a ceiling for m. |
 
 ## Background reading
 | Title | Source and link | Date published | Found by | Read by | Used for |
