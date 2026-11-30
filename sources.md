@@ -38,7 +38,7 @@
 
 | Data | Source | Period | Downloaded | By | Notes |
 | --- | --- | --- | --- | --- | --- |
-| Dirham fluctuation band changes | Bank Al-Maghrib press releases | 2018, 2020 | 10/11/2026 | Rayane | Research into the effective dates and changes in the dirham fluctuation band. Official press-release links to be included. |
+| Dirham fluctuation band changes | Bank Al-Maghrib, [Mise en œuvre de la réforme](https://www.bkam.ma/Trouvez-l-information-concernant/Reforme-du-regime-de-change/Mise-en-oeuvre-de-la-reforme); Ministry of Economy and Finance (joint BAM–Ministry announcements): [12 Jan 2018](https://www.finances.gov.ma/fr/pages/detail-actualite.aspx?fiche=2464), [6 Mar 2020](https://www.finances.gov.ma/fr/pages/detail-actualite.aspx?fiche=4949) | 2018-2020 | 10/11/2026 | Salma | Band widened from ±0.3% to ±2.5% from Monday 15 Jan 2018, and from ±2.5% to ±5% from 9 Mar 2020. Used for the vertical date lines on page 1 and the Levene test windows. |
 | USD/EGP (Egypt) | to be added | 2015-2025 | to be added  | Rayane | Comparison only |
 
 ## Assumptions for the scenarios (m: imported share of each sector's value)
