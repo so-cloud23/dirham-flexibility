@@ -20,6 +20,7 @@
 | Remittances check | [Office des Changes] (https://www.oc.gov.ma/fr/publications) | 2019 , 2023 | 17/11/2026 | Salma |"Recettes MRE", December issues: 64.86bn MAD (2019), 115.15bn MAD (2023). World Bank is 3.2% and 3.4% higher, because it also includes compensation of employees. | 
 | Tourism receipts | Office des Changes, [Évolution des recettes de voyages](https://www.oc.gov.ma/sites/default/files/Evol_recettes_Voyages_16.xlsx) | 2015–2025 (annual) | 25/11/2026 | Rayane | MAD millions converted to MAD bn. Output: `data/clean/oc_tourism.csv`. Cross-check with World Bank `ST.INT.RCPT.CD` not possible for 2023 (value missing), so Office des Changes kept as main source. |
 | Trade summary | World Bank WITS, Morocco by sector (`wits_imports_sector_2023.xlsx`) and `exports_by_category.csv`; Office des Changes (tourism); World Bank / Office des Changes (remittances) | 2023 | 25/11/2026 | Rayane | Imports rebuilt from the raw WITS sector file: kept the 16 sector groups only (the 4 "stages of processing" groups double count), mapped to our 6 categories + Other. Tourism and remittances added as separate rows. Values in US$m and MAD bn. Output: `data/clean/trade_summary.csv`. Limits: broad categories, not exact HS; payment currency approximated by main partner, not actual invoicing currency.
+| CPI sub-item weights | High Commission for Planning (HCP), official CPI weights, 2017 base | 2017 | Not recorded | Rayane | File: `data/raw/hcp_cpi_weights_2017.xlsx`. Used for household price-impact scenarios, including electricity, gas and fuels, vehicle running costs, vehicle purchases and food products. |
 
 
 ## Sources tested and not used
@@ -39,7 +40,8 @@
 | Data | Source | Period | Downloaded | By | Notes |
 | --- | --- | --- | --- | --- | --- |
 | Dirham fluctuation band changes | Bank Al-Maghrib, [Mise en œuvre de la réforme](https://www.bkam.ma/Trouvez-l-information-concernant/Reforme-du-regime-de-change/Mise-en-oeuvre-de-la-reforme); Ministry of Economy and Finance (joint BAM–Ministry announcements): [12 Jan 2018](https://www.finances.gov.ma/fr/pages/detail-actualite.aspx?fiche=2464), [6 Mar 2020](https://www.finances.gov.ma/fr/pages/detail-actualite.aspx?fiche=4949) | 2018-2020 | 10/11/2026 | Salma | Band widened from ±0.3% to ±2.5% from Monday 15 Jan 2018, and from ±2.5% to ±5% from 9 Mar 2020. Used for the vertical date lines on page 1 and the Levene test windows. |
-| USD/EGP (Egypt) | to be added | 2015-2025 | to be added  | Rayane | Comparison only |
+| USD/EGP exchange rates | Central Bank of Egypt (CBE), historical exchange-rate data | 2016, 2023, 2024 | 27/11/2026 | Rayane | Manually collected around three depreciation episodes: 2–3 Nov 2016, 10–11 Jan 2023 and 5–6 Mar 2024. Used for the Egypt exchange-rate pass-through analysis. |
+| Egypt inflation rates | Central Bank of Egypt (CBE), historical inflation-rate data | 2016–2025 | 27/11/2026 | Rayane | Manually collected for inflation comparisons: Nov 2016–Nov 2017, Jan 2023–Jan 2024 and Mar 2024–Mar 2025. Used for the Egypt pass-through analysis. |
 
 ## Assumptions for the scenarios (m: imported share of each sector's value)
 | Data | Source | Period | Downloaded | by | Notes |
@@ -55,6 +57,12 @@
 | Food: greenhouse tomato costs | [AgriMaroc, technical sheet](https://www.agrimaroc.net/2018/07/09/fiche-technique-tomate-sous-serre/5/) (2018); [AgriMaroc, budget](https://www.agrimaroc.ma/investir-culture-tomate-maroc-budget-rentabilite/) (2025) | 2018, 2025 | 27/11/2026| Salma | Used only to show which inputs dominate (labour, local fertiliser); imported/local split is our classification. The two years bracket 2023. |
 | Tourism: import leakage | [UN Atlas of the Oceans, citing UNCTAD](https://www.oceansatlas.org/subtopic/en/c/72/) | n.d. | 28/11/2026| Salma | 10–20% for diversified developing economies, 40–50% for small economies. |
 | Tourism: inputs ceiling | [HCP, Compte satellite du tourisme 2024 (base 2014)](https://www.hcp.ma/Note-d-information-Compte-satellite-du-tourisme-de-2024-Base-2014_a4222.html) | 2019, 2024 | 28/11/2026 | Salma | Production minus value added ≈ 45–47% of production (our calculation), a ceiling for m. |
+| OCP export scenario assumptions | `data/clean/scenario_revenue.csv` | 2023 | 30/11/2026 | Rayane | Used the Phosphates and fertilisers export value of MAD 87.081bn and imported-input share m: low 0.18, central 0.25, high 0.35. Applied the exporter gain formula to 5% and 10% depreciation and 5% appreciation. |
+| OCP imported raw-material sensitivity | OCP, Consolidated Financial Statements 2023, note 4.2.2, p. 21 | 2023 | 30/11/2026 | Rayane | Sulphur costs of MAD 8,088m and ammonia costs of MAD 10,144m used to estimate the impact of exchange-rate changes. Assumed 100% FX exposure for these costs as an illustrative sensitivity, not a reported OCP exposure figure. |
+| OCP USD bond sensitivity | OCP FY2023 financial statements | 2023 | 30/11/2026 | Rayane | Used USD 2.25bn in bond principal to illustrate the effect of dirham movements on its MAD-equivalent value, assuming the amount is unhedged. This is a sensitivity, not a complete measure of OCP's net foreign-currency debt exposure. |
+OCP case study outputs: `dashboard/ocp_export_scenarios.csv` and `dashboard/ocp_combined_scenarios.csv`.
+
+The export revenue, imported raw-material cost and USD bond sensitivities are separate calculations using different assumptions. They should not be interpreted as one consolidated financial forecast.
 
 ## Background reading
 | Title | Source and link | Date published | Found by | Read by | Used for |
