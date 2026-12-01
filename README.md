@@ -11,12 +11,12 @@ By Salma Ouachtar and Rayane Allouah. December 2026 Dashboard: link coming soon.
 
  ### Repository structure 
  dirham-flexibility/
-├── notebooks/        # [01_fx.ipynb], [02_trade.ipynb], 03_scenarios.ipynb, 04_analysis.ipynb, [costs notebook]
-├── data/clean/       # cleaned, derived data (trade_summary.csv, hcp_inflation_yearly.csv, ...)
-├── dashboard/        # files used by Tableau (p1_*.csv, scenario_revenue.csv, winners_losers.csv, ...)
-├── charts/           # exported charts (e.g. chart4_isoprofit.png)
-├── sources.md        # every data source, with link, period, download date and notes
-└── README.md
+    ├── notebooks/        # [01_fx.ipynb], [02_trade.ipynb], 03_scenarios.ipynb, 04_analysis.ipynb, [costs notebook]
+    ├── data/clean/       # cleaned, derived data (trade_summary.csv, hcp_inflation_yearly.csv, ...)
+    ├── dashboard/        # files used by Tableau (p1_*.csv, scenario_revenue.csv, winners_losers.csv, ...)
+    ├── charts/           # exported charts (e.g. chart4_isoprofit.png)
+    ├── sources.md        # every data source, with link, period, download date and notes
+    └── README.md
 Raw exchange-rates files from Bank Al-Maghrib are not redistributed (see Data and sources).
 
 #### Method in brief
