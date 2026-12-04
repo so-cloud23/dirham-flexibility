@@ -1,3 +1,23 @@
+# ===== Dirham project: data not redistributed =====
+data/raw/
+data/rawfx_rates_raw.csv
+data/clean/fx_rates.csv
+data/clean/fx_indexed.csv
+data/clean/corrections_log_*.csv
+*yahoo*
+
+# ===== Old or working notebooks (not part of the project) =====
+Copy of *.ipynb
+*_salma.ipynb
+* - Rayane.ipynb
+scenarios.ipynb
+checks*.ipynb
+
+# ===== Secrets =====
+*secret*
+*.key
+.DS_Store
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
