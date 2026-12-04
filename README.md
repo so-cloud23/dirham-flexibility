@@ -24,10 +24,10 @@ All results are first-round effects at 2023 levels, not forecasts.
  ### Repository structure 
  | Folder / file | What's in it |
 |---|---|
-| `notebooks/` | Colab notebooks: [01_fx], [02_trade], 03_scenarios, 04_analysis, [costs notebook] |
+| `notebooks/` | 01_fx.ipynb (exchange rates, volatility, Levene test) · 02_trade.ipynb (trade, tourism, remittances, prices) · 03_scenarios.ipynb (gains, costs, winners and losers) · 04_analysis.ipynb (sensitivity, OCP case study, iso-profit curves) |
 | `data/clean/` | Cleaned, derived data, e.g. `trade_summary.csv`, `hcp_inflation_yearly.csv` |
-| `dashboard/` | Files used by Tableau, e.g. `p1_*.csv`, `scenario_revenue.csv`, `winners_losers.csv` |
-| `charts/` | Charts kept outside the dashboard: iso-profit curves (chart4_isoprofit.png), rolling volatility |
+| `dashboard/` | Files used by Tableau: p1_*.csv, levene_results.csv (page 1) · earned_spent.csv, tourism_remittances.csv, p2_partners_dumbbell.csv (page 2) · winners_losers.csv, cost_split.csv, sensitivity.csv, sector_m.csv (page 3) · ocp_scenarios.csv, ocp_decisions.csv (page 4) |
+| `charts/` | Charts kept outside the dashboard: iso-profit curves (chart4_isoprofit.png), daily volatility (chart2_volatility.png) |
 | `sources.md` | Every data source, with link, period, download date and notes |
 | `README.md` | This file |
 
@@ -85,8 +85,9 @@ Exchange-rate data: Bank Al-Maghrib, official exchange rates; authors' calculati
 
 1. Open the notebooks in Google Colab and mount Google Drive.
 2. Set PROJECT_DIR in the setup cell to your copy of the project folder.
-3. Run the notebooks in order: [01 → 02 → 03 → 04].
+3. Run the notebooks in order: 01_fx → 02_trade → 03_scenarios → 04_analysis. Each one reads files saved by the ones before it.
 4. The Bank Al-Maghrib API key is read from Colab Secrets and is not included in this repository.
+5. Raw files (data/raw/) are not included. 01_fx downloads the Bank Al-Maghrib rates only if data/raw/fx_bam_raw.csv is missing, using your own key saved in Colab Secrets as BAM_KEY. The WITS files can be downloaded from wits.worldbank.org (see sources.md).
 
 
 
