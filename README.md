@@ -82,12 +82,12 @@ Main sources: Bank Al-Maghrib (exchange rates, band dates), World Bank WITS and 
 Exchange-rate data: Bank Al-Maghrib, official exchange rates; authors' calculations. Raw data not redistributed.
 
 #### How to run 
-
-1. Open the notebooks in Google Colab and mount Google Drive.
-2. Set PROJECT_DIR in the setup cell to your copy of the project folder.
-3. Run the notebooks in order: 01_fx → 02_trade → 03_scenarios → 04_analysis. Each one reads files saved by the ones before it.
-4. The Bank Al-Maghrib API key is read from Colab Secrets and is not included in this repository.
-5. Raw files (data/raw/) are not included. 01_fx downloads the Bank Al-Maghrib rates only if data/raw/fx_bam_raw.csv is missing, using your own key saved in Colab Secrets as BAM_KEY. The WITS files can be downloaded from wits.worldbank.org (see sources.md).
+1. Install the packages in requirements.txt (in Colab, most are already installed; wbgapi and comtradeapicall are installed by the notebooks).
+2. Open the notebooks in Google Colab and mount Google Drive.
+3. Set PROJECT_DIR in the setup cell to your copy of the project folder.
+4. Run the notebooks in order: 01_fx → 02_trade → 03_scenarios → 04_analysis. Each one reads files saved by the ones before it.
+5. The Bank Al-Maghrib API key is read from Colab Secrets and is not included in this repository.
+6. Raw files (data/raw/) are not included. 01_fx downloads the Bank Al-Maghrib rates only if data/raw/fx_bam_raw.csv is missing, using your own key saved in Colab Secrets as BAM_KEY. The WITS files can be downloaded from wits.worldbank.org (see sources.md).
 
 
 
