@@ -1,0 +1,9 @@
+category,type,year,exports_usd_m,imports_usd_m,net_usd_m,exports_mad_bn,imports_mad_bn,net_mad_bn,export_currency,import_currency,source
+Cars and parts,goods,2023,9252.98645,8383.09805,869.8883999999998,93.7425359922504,84.92964676055364,8.812889231696767,euro,euro,"WITS 2023, Sector grouping, regrouped into 6 categories"
+Phosphates and fertilisers,goods,2023,8595.43924,5805.081440000001,2790.357799999999,87.08088752522721,58.81161274446099,28.26927478076622,dollar,dollar,"WITS 2023, Sector grouping, regrouped into 6 categories"
+Food and agriculture,goods,2023,8255.32342,10183.89901,-1928.5755899999986,83.63515466155447,103.17366448606096,-19.538509824506487,euro,dollar,"WITS 2023, Sector grouping, regrouped into 6 categories"
+Electrical parts,goods,2023,8230.219799999999,13611.26087,-5381.041070000001,83.38082844870391,137.89646390391985,-54.51563545521595,euro,euro,"WITS 2023, Sector grouping, regrouped into 6 categories"
+Clothing and textiles,goods,2023,4880.807970000001,5192.74165,-311.9336799999992,49.447745251911364,52.607963240190706,-3.1602179882793457,euro,euro,"WITS 2023, Sector grouping, regrouped into 6 categories"
+Other,goods,2023,3248.02999,27468.91746,-24220.88747,32.90597796579328,278.28917696752984,-245.38319900173656,mixed,"mixed (mostly fuel, in dollars)","WITS 2023, Sector grouping, regrouped into 6 categories"
+Tourism receipts,services,2023,10617.05572609192,,,107.562,,,euro (mostly),,"Office des Changes, Recettes voyages"
+Remittances,transfers,2023,11749.6024519835,,,119.03589578364688,,,euro (mostly),,World Bank BX.TRF.PWKR.CD.DT
