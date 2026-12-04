@@ -1,0 +1,13 @@
+impact_type,category,exchange_rate_shock_pct,pass_through,baseline_imports_mad_m,additional_import_cost_mad_m,estimated_cpi_impact_pct
+Import costs,Fuel,5.0,,122017.21680650659,6100.86084032533,
+Import costs,Fuel,10.0,,122017.21680650659,12201.72168065066,
+Import costs,Food,5.0,,103173.66448606095,5158.683224303048,
+Import costs,Food,10.0,,103173.66448606095,10317.366448606095,
+Import costs,Other,5.0,,490517.64681014844,24525.88234050742,
+Import costs,Other,10.0,,490517.64681014844,49051.76468101484,
+Household CPI,All households,5.0,0.2,,,1.0
+Household CPI,All households,5.0,0.35,,,1.7499999999999998
+Household CPI,All households,5.0,0.5,,,2.5
+Household CPI,All households,10.0,0.2,,,2.0
+Household CPI,All households,10.0,0.35,,,3.4999999999999996
+Household CPI,All households,10.0,0.5,,,5.0

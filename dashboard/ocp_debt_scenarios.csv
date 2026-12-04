@@ -1,0 +1,4 @@
+scenario,exchange_rate_change_pct,baseline_debt_mad_m,adjusted_debt_mad_m,change_in_debt_mad_m
+Dirham 5% weaker,5,22794.975,23934.72375,1139.7487500000025
+Dirham 10% weaker,10,22794.975,25074.4725,2279.4975000000013
+Dirham 5% stronger,-5,22794.975,21655.226249999996,-1139.7487500000025

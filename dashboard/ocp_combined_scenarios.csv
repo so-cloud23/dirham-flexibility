@@ -1,0 +1,4 @@
+scenario,change_in_raw_material_cost_mad_m,change_in_ebitda_pct,change_in_debt_mad_m,overall_impact
+Dirham 5% weaker,911.6,-3.1011021907742498,1139.7487500000025,Higher input costs and higher MAD value of USD debt.
+Dirham 10% weaker,1823.2,-6.202204381548512,2279.4975000000013,Strong pressure on profitability and higher MAD value of USD debt.
+Dirham 5% stronger,-911.6,3.1011021907742498,-1139.7487500000025,Lower input costs and lower MAD value of USD debt.

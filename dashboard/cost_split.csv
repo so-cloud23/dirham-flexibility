@@ -1,0 +1,13 @@
+exchange_rate_shock_pct,pass_through,group,cost_mad_bn
+5,0.2,Households,-8.85262
+5,0.2,Importers and firms,-18.6428064051358
+5,0.35,Households,-15.492085000000001
+5,0.35,Importers and firms,-12.0033414051358
+5,0.5,Households,-22.131550000000004
+5,0.5,Importers and firms,-5.363876405135797
+10,0.2,Households,-17.70524
+10,0.2,Importers and firms,-37.2856128102716
+10,0.35,Households,-30.984170000000002
+10,0.35,Importers and firms,-24.0066828102716
+10,0.5,Households,-44.26310000000001
+10,0.5,Importers and firms,-10.727752810271594

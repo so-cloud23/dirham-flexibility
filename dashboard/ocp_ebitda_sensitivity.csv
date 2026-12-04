@@ -1,0 +1,4 @@
+scenario,exchange_rate_change_pct,change_in_raw_material_cost_mad_m,adjusted_raw_material_cost_mad_m,estimated_ebitda_mad_m,change_in_ebitda_pct
+Dirham 5% weaker,5,911.6,19143.6,28484.4,-3.1011021907742498
+Dirham 10% weaker,10,1823.2,20055.2,27572.8,-6.202204381548512
+Dirham 5% stronger,-5,-911.6,17320.4,30307.6,3.1011021907742498
