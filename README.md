@@ -3,6 +3,8 @@ What would a weaker , more flexible Moroccan dirham mean for Morocco's exporters
 
 By Salma Ouachtar & Rayane Allouah.
 **Live dashboard:** [Dirham flexibility on Tableau Public](https://public.tableau.com/app/profile/salma.ouachtar/viz/dirham-flexibility)
+<img width="1468" height="892" alt="page3_winners_losers" src="https://github.com/user-attachments/assets/97354497-a294-4040-b150-24a7e2a75876" />
+
 Post : link coming soon. 
 
  ## Questions 
