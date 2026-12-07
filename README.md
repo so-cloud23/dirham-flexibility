@@ -1,7 +1,9 @@
 # A more flexible dirham: who wins and who loses?
 What would a weaker , more flexible Moroccan dirham mean for Morocco's exporters, importers and households? This project looks at how the dirham moved since 2015 and estimates the first-round gains and losses of a 5% or 10% depreciation, sector by sector, with a case study of OCP.
 
-By Salma Ouachtar & Rayane Allouah. December 2026 Dashboard: link coming soon. Post : link coming soon. 
+By Salma Ouachtar & Rayane Allouah.
+**Live dashboard:** [Dirham flexibility on Tableau Public](https://public.tableau.com/app/profile/salma.ouachtar/viz/dirham-flexibility)
+Post : link coming soon. 
 
  ## Questions 
    1. How flexible has the dirham become since the band widenings of 2018 (±2.5%) and 2020 (±5%) ?
